@@ -1,30 +1,17 @@
-### Hello World
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Giuseppe
+=================================================================================================================================
 
-I use JavaScript frameworks and libraries for frontend development such as **React**, **Next.js**, **Angular**, and **Vue**.
+JavaScript Developer
+--------------------
 
-I have experience writing styles with **SCSS** following the **BEM** methodology, using utility classes with **Tailwind CSS**, and integrating UI libraries like **Chakra UI**, and **ShadCN** to create modern, accessible, and maintainable interfaces.
+Full-stack JavaScript/TypeScript developer building end-to-end web and desktop applications primarily with Bun, Next.js and Vue on the frontend, NestJS on the backend, and Tauri for cross-platform desktop software. Alongside experience with React and Angular, I craft modern, accessible, and maintainable interfaces using SCSS (BEM methodology), Tailwind CSS, shadcn/ui, and Chakra UI. I follow a TDD approach, writing unit and UI component tests with Vitest, Jest, and React Testing Library, while maintaining clear documentation with Swagger and Storybook and optimizing performance through browser dev tools and debuggers. My daily workflow is powered by AI tooling such as Ollama, Claude Code, and Cursor to accelerate development, refactoring, and code quality.
 
-I write automated tests to ensure code robustness, reliability, and maintainability, utilizing **Jest**, **Vitest**, and **React Testing Library** for unit tests and UI component testing.
+* 🌍  I'm based in Italy
+* 🖥️  See my portfolio at [this link](http://giuvsh.github.io/)
+* 🧠  I'm currently learning Agentic workflows, context & memory engineering, RAG retrieval optimization, LLM evaluation (evals), and low-latency inference.
 
-I also create documentation using tools like **Swagger** and **Storybook**.
-
-Additionally, I perform debugging and code optimization using browser developer tools and debuggers.
-
-<div align="center">
-<a href="https://reverb6821.github.io" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-reverb6821.github.io-blue?style=flat&logo=google-chrome"></a>
-
-<a href="https://linkedin.com/in/tuoprofilo">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-</a>
-
-<a href="https://linkedin.com/in/tuoprofilo">
-  <img src="https://img.shields.io/badge/Mastodon-6364FF?style=flat&logo=mastodon&logoColor=white" alt="LinkedIn Badge">
-</a>
-
-<a href="https://github.com/reverb6821" target="_blank"><img alt="Github" src="https://img.shields.io/github/followers/reverb6821?label=follow&style=social"></a> 
-
-</div>
-
+<p align="left">
+  
 ```javascript
 const reverb6821 = {
     pronouns: 'He' | 'Him',
@@ -32,30 +19,24 @@ const reverb6821 = {
     askMeAbout: ['web development', 'tech', 'music', 'movie', 'gaming'],
     technologies: {
         frontEnd: {
-            js: ['typeScript', 'es6', 'react.js', 'next.js'],
+            js: ['typeScript', 'es6', 'vue.js', 'next.js'],
             css: ['sass', 'tailwindCSS'],
-            library: ['shadcn', 'chakra-ui'],
+            library: ['shadcn'],
             store: ['redux toolkit', 'zustand']
         },
         backEnd: {
-            js:'Express'
+            js:['nestjs', 'fastify', 'express']
         },
         testing: {
             js: ['Jest', 'vitest', 'react-testing-library']
         },
+        ai: ['claude', 'cursor', 'ollama', 'mcp'],
         databases: ['postgres', 'mariadb'],
-        misc: ['webpack', 'rollup', 'storybook', 'tanstack/react-query', 'tanstack/react-router']
+        misc: ['webpack', 'rollup', 'storybook', 'tanstack/react-query', 'tanstack/react-router', 'tauri2']
     },
     architecture: ['OOP', 'MVC', 'Website', 'REST', 'API']
 };
 ```
-
-<div align="center" style="display: flex; justify-content: center; gap: 10px;">   
-    
-![reverb6821's Stats](https://github-readme-stats.vercel.app/api?username=reverb6821&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-
-![reverb6821's Streak](https://github-readme-streak-stats.herokuapp.com/?user=reverb6821&theme=vue-dark&hide_border=true)
-
-![reverb6821's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reverb6821&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
-
+  
+</p>
 </div>
